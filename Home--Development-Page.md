@@ -10,3 +10,4 @@ Code review :
 
 [Wire Diagram](https://www.figma.com/file/mqUzLLVwDXy6ic4820n32q/Untitled?node-id=0%3A1)
 
+[DB Schema](https://whimsical.com/UWmxeYLLhACxMwWpSH6cTB)
