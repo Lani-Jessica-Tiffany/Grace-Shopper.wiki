@@ -7,6 +7,16 @@ Code review :
 
 - [ ] Monday, April 27:  4:00pm - 5:00pm
 
+## Upcoming for Ben's Code Review 2
+I will be asking you these questions individually in your next code review:
+
+- After our first code review, what do you think has been the hardest part?
+- After our first code review, what do you expect to be the hardest part?
+
+Then, in our second code review, after you've answered above, I will ask what changed?
+
+- As you went along with the project, what became the hardest part? Did it change from what you originally thought?
+
 
 [Overview / WorkFlow](https://docs.google.com/document/d/1GAxGyenMaaSpvj0_xgvaKMdJEbz-u5SjQ9qFE-b1wWs/edit)
 
