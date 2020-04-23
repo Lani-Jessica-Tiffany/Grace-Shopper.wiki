@@ -26,3 +26,8 @@ Then, in our second code review, after you've answered above, I will ask what ch
 [DB Schema](https://whimsical.com/UWmxeYLLhACxMwWpSH6cTB)
 
 [Caches ](https://gist.github.com/b17z/ae2d839d4729fcc3c210790f2f871182)
+
+### About us:
+[Contract](https://docs.google.com/document/d/13i8O8nOL_y2OyXh-rzwy1Vqvmw8ci4cAUIlKH01iI7k/edit?usp=sharing)
+
+[Norms](https://docs.google.com/document/d/1xni4DkH1CpTCngQpGuZFzXF5JRyQpxuxyrfEJ2AdlCo/edit#)
