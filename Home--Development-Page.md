@@ -1,13 +1,13 @@
-Welcome to the Grace-Shopper wiki!
+# Welcome to the Grace-Shopper wiki!
 
-Timeline: 
+### Timeline: 
 Code review : 
 
 - [x] Wednesday, April 22: 11:00am - 12:00am
 
 - [ ] Monday, April 27:  4:00pm - 5:00pm
 
-## Upcoming for Ben's Code Review 2
+### Upcoming for Ben's Code Review 2
 I will be asking you these questions individually in your next code review:
 
 - After our first code review, what do you think has been the hardest part?
@@ -18,8 +18,11 @@ Then, in our second code review, after you've answered above, I will ask what ch
 - As you went along with the project, what became the hardest part? Did it change from what you originally thought?
 
 
+### References:
 [Overview / WorkFlow](https://docs.google.com/document/d/1GAxGyenMaaSpvj0_xgvaKMdJEbz-u5SjQ9qFE-b1wWs/edit)
 
 [Wire Diagram](https://www.figma.com/file/mqUzLLVwDXy6ic4820n32q/Untitled?node-id=0%3A1)
 
 [DB Schema](https://whimsical.com/UWmxeYLLhACxMwWpSH6cTB)
+
+[Caches ](https://gist.github.com/b17z/ae2d839d4729fcc3c210790f2f871182)
