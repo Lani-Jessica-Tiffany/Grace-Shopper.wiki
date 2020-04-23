@@ -2,10 +2,7 @@
 
 ## Get some Bubble Tea 💃🏻 
 
-[Take me to the BOBA](https://boba-girls.herokuapp.com/)
+[Take me to the Boba](https://bobasaur.herokuapp.com/)
 
 
 
-git push heroku master
-
-https://git.heroku.com/boba-girls.git
