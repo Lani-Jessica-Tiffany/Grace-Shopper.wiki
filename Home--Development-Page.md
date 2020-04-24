@@ -31,7 +31,16 @@ Then, in our second code review, after you've answered above, I will ask what ch
 
 [GitHub Merge info](https://gist.github.com/b17z/378180b473bfd229414e881549b430d2 )
 
+### Heroku:
+- See heroku database on your local machine: 
+- link up the database:
+  - In postico: create a new window (call it 'your-app-name')
+  - Add the Database credentials from Heroku/datastores database credentials page. 
+  - Connect in postico, and you should be able to the the data that the Heroku app is running!
+
+
 ### About us:
 [Contract](https://docs.google.com/document/d/13i8O8nOL_y2OyXh-rzwy1Vqvmw8ci4cAUIlKH01iI7k/edit?usp=sharing)
 
 [Norms](https://docs.google.com/document/d/1xni4DkH1CpTCngQpGuZFzXF5JRyQpxuxyrfEJ2AdlCo/edit#)
+
