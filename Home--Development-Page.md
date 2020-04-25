@@ -27,7 +27,7 @@ Then, in our second code review, after you've answered above, I will ask what ch
 
 [Caches ](https://gist.github.com/b17z/ae2d839d4729fcc3c210790f2f871182)
 
-[GitHub for Organizations for Dummies?](https://docs.google.com/document/d/1rj9_yk6tXdJuH6aQ5P8gGhXAi1JblCU_4OoegU9h5Os/edit)
+[GitHub Organizations for Dummies?](https://docs.google.com/document/d/1rj9_yk6tXdJuH6aQ5P8gGhXAi1JblCU_4OoegU9h5Os/edit)
 
 [GitHub Merge info](https://gist.github.com/b17z/378180b473bfd229414e881549b430d2 )
 
