@@ -32,7 +32,7 @@ Then, in our second code review, after you've answered above, I will ask what ch
 [GitHub Merge info](https://gist.github.com/b17z/378180b473bfd229414e881549b430d2 )
 
 ### Heroku:
-- See heroku database on your local machine: 
+Seed heroku database on your local machine: 
 - link up the database:
   - In postico: create a new window (call it 'your-app-name')
   - Add the Database credentials from Heroku/datastores database credentials page. 
