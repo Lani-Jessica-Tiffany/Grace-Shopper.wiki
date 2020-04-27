@@ -5,7 +5,7 @@ Code review :
 
 - [x] Wednesday, April 22: 11:00am - 12:00am
 
-- [ ] Monday, April 27:  4:00pm - 5:00pm
+- [ ] Monday, April 27:  11:00am - 12:00am
 
 ### Upcoming for Ben's Code Review 2
 I will be asking you these questions individually in your next code review:
