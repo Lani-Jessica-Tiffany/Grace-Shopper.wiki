@@ -1,4 +1,4 @@
-# Welcome to the Grace-Shopper wiki!
+# Welcome to the Bobasaur Ref Page!
 
 ### Timeline: 
 Code review : 
@@ -35,10 +35,15 @@ Then, in our second code review, after you've answered above, I will ask what ch
 
 ### CSS resources to check out:
 [Bulma](https://bulma.io/)
+
 [Material.ui](https://material-ui.com/)
+
 [NES.css](https://nostalgic-css.github.io/NES.css/)
+
 [paperCSS](https://www.getpapercss.com/)
+
 [Styled Components](https://styled-components.com/)
+
 [emotion.sh](https://emotion.sh/docs/introduction)
 
 ### Heroku:
